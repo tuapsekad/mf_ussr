@@ -1336,7 +1336,11 @@
 
 [Ах, водевиль, водевиль...(1980)](https://max.ru/channel_mf_ussr/AaImWf6vSe0)
 
+[Военно-полевой роман(1984)](https://max.ru/channel_mf_ussr/AaIqpUZtELQ)
 
+[Женщины(1965)](https://max.ru/channel_mf_ussr/AaIqrEm2IaY)
+
+[Семь невест ефрейтора Збруева(1970)](https://max.ru/channel_mf_ussr/AaIqs0QsHvc)
 
 
 
