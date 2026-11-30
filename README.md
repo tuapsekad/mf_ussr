@@ -316,6 +316,7 @@
 
 [Приключения поросёнка Фунтика(1986)](https://max.ru/channel_mf_ussr/AaIHHoLkRiE)
 
+[Приключения Буратино(1959)](https://max.ru/channel_mf_ussr/AaIqyllCQIE)
 
 
 ### Художественные фильмы
