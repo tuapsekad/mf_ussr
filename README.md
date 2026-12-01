@@ -1359,6 +1359,10 @@
 
 [На переломе(1957)](https://max.ru/channel_mf_ussr/AaIwPhDqU0U)
 
+[Баллада о доблестном рыцаре Айвенго(1982)](https://max.ru/channel_mf_ussr/AaIwWYiTO6Q)
+
+[Верьте мне, люди(1964)](https://max.ru/channel_mf_ussr/AaIwpOd6F2Y)
+
 
 
 
