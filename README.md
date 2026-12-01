@@ -1353,7 +1353,11 @@
 
 [За прекрасных дам!(1989)](https://max.ru/channel_mf_ussr/AaIv-PHuChI)
 
+[Будни и праздники(1961)](https://max.ru/channel_mf_ussr/AaIwLgsYR0Q)
 
+[Зелёный патруль(1961)](https://max.ru/channel_mf_ussr/AaIwNTqCD54)
+
+[На переломе(1957)](https://max.ru/channel_mf_ussr/AaIwPhDqU0U)
 
 
 
