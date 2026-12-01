@@ -1343,6 +1343,17 @@
 
 [Семь невест ефрейтора Збруева(1970)](https://max.ru/channel_mf_ussr/AaIqs0QsHvc)
 
+[Прощальная гастроль «Артиста»(1979)](https://max.ru/channel_mf_ussr/AaIv26QgQzg)
+
+[Леди Макбет Мценского уезда(1989)](https://max.ru/channel_mf_ussr/AaIv5N4YekM)
+
+[72 градуса ниже нуля(1976)](https://max.ru/channel_mf_ussr/AaIv5ge_E4Y)
+
+[Чёрная роза - эмблема печали, красная роза - эмблема любви(1989)](https://max.ru/channel_mf_ussr/AaIv97T7Ehk)
+
+[За прекрасных дам!(1989)](https://max.ru/channel_mf_ussr/AaIv-PHuChI)
+
+
 
 
 
