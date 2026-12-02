@@ -1363,6 +1363,16 @@
 
 [Верьте мне, люди(1964)](https://max.ru/channel_mf_ussr/AaIwpOd6F2Y)
 
+[Далекий голос кукушки(1985)](https://max.ru/channel_mf_ussr/AaI1Y8TYFKk)
+
+[Часовщик и курица(1989)](https://max.ru/channel_mf_ussr/AaI1gyePKaI)
+
+[Трясина(1977)](https://max.ru/channel_mf_ussr/AaI1j2EMBAc)
+
+[Кортик(1974)](https://max.ru/channel_mf_ussr/AaI1kXo7WMo)
+
+
+
 
 
 
