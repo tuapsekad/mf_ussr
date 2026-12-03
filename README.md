@@ -1371,6 +1371,12 @@
 
 [Кортик(1974)](https://max.ru/channel_mf_ussr/AaI1kXo7WMo)
 
+[Мамлюк(1958)](https://max.ru/channel_mf_ussr/AaI6cq9LLpM)
+
+[Безумный день(1956)](https://max.ru/channel_mf_ussr/AaI6d2IiErA)
+
+[Нейлон 100%](https://max.ru/channel_mf_ussr/AaI6faZHQao)
+
 
 
 
