@@ -1377,6 +1377,18 @@
 
 [Нейлон 100%](https://max.ru/channel_mf_ussr/AaI6faZHQao)
 
+[Осенние сны(1987)](https://max.ru/channel_mf_ussr/AaJFCquZECA)
+
+[Странные взрослые(1974)](https://max.ru/channel_mf_ussr/AaJFDCEEPf0)
+
+[Однолюбы(1982)](https://max.ru/channel_mf_ussr/AaJFFGI-Cmo)
+
+[Не ходите, девки, замуж(1985)](https://max.ru/channel_mf_ussr/AaJFF0xJW84)
+
+[Иван(1982)](https://max.ru/channel_mf_ussr/AaJFHXXmD0o)
+
+[Хозяйка детского дома(1983)](https://max.ru/channel_mf_ussr/AaJFK8AvXLE)
+
 
 
 
