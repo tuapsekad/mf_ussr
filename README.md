@@ -1389,6 +1389,15 @@
 
 [Хозяйка детского дома(1983)](https://max.ru/channel_mf_ussr/AaJFK8AvXLE)
 
+[Мы, нижеподписавшиеся(1980)](https://max.ru/channel_mf_ussr/AaJJmIvATXU)
+
+[Почти смешная история(1977)](https://max.ru/channel_mf_ussr/AaJJnIuOVWA)
+
+[Шофёр на один рейс(1981)](https://max.ru/channel_mf_ussr/AaJJnfdHbOI)
+
+[Старый Новый год(1980)](https://max.ru/channel_mf_ussr/AaJJofMkAhg)
+
+
 
 
 
