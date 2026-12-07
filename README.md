@@ -1397,6 +1397,12 @@
 
 [Старый Новый год(1980)](https://max.ru/channel_mf_ussr/AaJJofMkAhg)
 
+[С тобой и без тебя(1973)](https://max.ru/channel_mf_ussr/AaJQ8U5kGmg)
+
+[Не было печали(1982)](https://max.ru/channel_mf_ussr/AaJQ85E5GSo)
+
+[Мы жили по соседству(1982)](https://max.ru/channel_mf_ussr/AaJRAUkvRD8)
+
 
 
 
