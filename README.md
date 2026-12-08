@@ -1403,7 +1403,9 @@
 
 [Мы жили по соседству(1982)](https://max.ru/channel_mf_ussr/AaJRAUkvRD8)
 
+[Очередной рейс(1958)](https://max.ru/channel_mf_ussr/AaJUcneLe4g)
 
+[Не было бы счастья...(1983)](https://max.ru/channel_mf_ussr/AaJUdveTBnc)
 
 
 
