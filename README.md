@@ -1407,6 +1407,16 @@
 
 [Не было бы счастья...(1983)](https://max.ru/channel_mf_ussr/AaJUdveTBnc)
 
+[Позови меня в даль светлую(1977)](https://max.ru/channel_mf_ussr/AaJZaJ0HZF8)
+
+[Дочки-матери(1974)](https://max.ru/channel_mf_ussr/AaJZaquwVnM)
+
+[Горожане(1975)](https://max.ru/channel_mf_ussr/AaJZcXHwDz4)
+
+[Не бойся, я с тобой!(1981)](https://max.ru/channel_mf_ussr/AaJZeU9LbR4)
+
+
+
 
 
 
