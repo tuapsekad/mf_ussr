@@ -1415,7 +1415,13 @@
 
 [Не бойся, я с тобой!(1981)](https://max.ru/channel_mf_ussr/AaJZeU9LbR4)
 
+[Ещё люблю, ещё надеюсь(1984)](https://max.ru/channel_mf_ussr/AaJfcT2seQ4)
 
+[Ищу человека(1973)](https://max.ru/channel_mf_ussr/AaJfeBSrbjQ)
+
+[Мачеха(1973)](https://max.ru/channel_mf_ussr/AaJfegu0C-I)
+
+[Срок давности(1983)](https://max.ru/channel_mf_ussr/AaJfg-GJNvA)
 
 
 
