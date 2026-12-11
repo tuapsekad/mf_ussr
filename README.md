@@ -1423,9 +1423,17 @@
 
 [Срок давности(1983)](https://max.ru/channel_mf_ussr/AaJfg-GJNvA)
 
+[Своя земля(1973)](https://max.ru/channel_mf_ussr/AaJjekNOAe0)
 
+[Журавль в небе(1977)](https://max.ru/channel_mf_ussr/AaJjfC9lcyw)
 
+[Безотцовщина(1976)](https://max.ru/channel_mf_ussr/AaJjfXHKCYc)
 
+[Дамское танго(1983)](https://max.ru/channel_mf_ussr/AaJjgk5UZqk)
+
+[И жизнь, и слёзы, и любовь(1983)](https://max.ru/channel_mf_ussr/AaJjiwiOG3A)
+
+[Любимая женщина механика Гаврилова(1981)](https://max.ru/channel_mf_ussr/AaJjjKKIR8Y)
 
 
 
