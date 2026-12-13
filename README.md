@@ -1435,5 +1435,19 @@
 
 [Любимая женщина механика Гаврилова(1981)](https://max.ru/channel_mf_ussr/AaJjjKKIR8Y)
 
+[Весёлое волшебство(1969)](https://max.ru/channel_mf_ussr/AaJt2KEuEd0)
+
+[Новые похождения Кота в сапогах(1958)](https://max.ru/channel_mf_ussr/AaJt31yCHkI)
+
+[Раз, два – горе не беда!(1988)](https://max.ru/channel_mf_ussr/AaJt7eYVcZU)
+
+[Сказка, рассказанная ночью(1981)](https://max.ru/channel_mf_ussr/AaJt-8tGPDg)
+
+[Кольца Альманзора(1977)](https://max.ru/channel_mf_ussr/AaJuE53eAok)
+
+[Пока бьют часы(1976)](https://max.ru/channel_mf_ussr/AaJuGVUgZVU)
+
+
+
 
 
