@@ -1457,7 +1457,15 @@
 
 [Оптимистическая трагедия(1963)](https://max.ru/channel_mf_ussr/AaJzmnJFdeo)
 
+[Плохой хороший человек(1973)](https://max.ru/channel_mf_ussr/AaJ4KHHoK7M)
 
+[Король Лир(1970)](https://max.ru/channel_mf_ussr/AaJ4PVaGPXE)
+
+[Мы смерти смотрели в лицо(1980)](https://max.ru/channel_mf_ussr/AaJ4PWPIM-c)
+
+[Хроника пикирующего бомбардировщика(1967)](https://max.ru/channel_mf_ussr/AaJ4QPFUDwk)
+
+[Вариант «Омега»(1975)](https://max.ru/channel_mf_ussr/AaJ4Rh4YYYk)
 
 
 
