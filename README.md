@@ -318,6 +318,9 @@
 
 [Приключения Буратино(1959)](https://max.ru/channel_mf_ussr/AaIqyllCQIE)
 
+[Ровно в три пятнадцать(1959)](https://max.ru/channel_mf_ussr/AaJ9lJ59POA)
+
+
 
 ### Художественные фильмы
 
@@ -1466,6 +1469,14 @@
 [Хроника пикирующего бомбардировщика(1967)](https://max.ru/channel_mf_ussr/AaJ4QPFUDwk)
 
 [Вариант «Омега»(1975)](https://max.ru/channel_mf_ussr/AaJ4Rh4YYYk)
+
+[Девичья весна(1960)](https://max.ru/channel_mf_ussr/AaJ9rbUzUmU)
+
+[Гранатовый браслет(1964)](https://max.ru/channel_mf_ussr/AaJ9snIre8E)
+
+[Полёт с космонавтом(1980)](https://max.ru/channel_mf_ussr/AaJ9wtxSEj0)
+
+[Крах инженера Гарина(1973)](https://max.ru/channel_mf_ussr/AaJ92TWsPPM)
 
 
 
