@@ -320,6 +320,9 @@
 
 [Ровно в три пятнадцать(1959)](https://max.ru/channel_mf_ussr/AaJ9lJ59POA)
 
+[Оранжевое горлышко(1954)](https://max.ru/channel_mf_ussr/AaKCrSNDI6A)
+
+
 
 
 ### Художественные фильмы
@@ -1478,7 +1481,15 @@
 
 [Крах инженера Гарина(1973)](https://max.ru/channel_mf_ussr/AaJ92TWsPPM)
 
+[Встретимся у фонтана(1976)](https://max.ru/channel_mf_ussr/AaKCvoQWf2Q)
 
+[Небесные ласточки(1976)](https://max.ru/channel_mf_ussr/AaKCzZzNJSs)
+
+[Крепкий орешек(1967)](https://max.ru/channel_mf_ussr/AaKC0LFLLeI)
+
+[Трест, который лопнул(1982)](https://max.ru/channel_mf_ussr/AaKC9tl1GnI)
+
+[Пограничный пёс Алый(1979)](https://max.ru/channel_mf_ussr/AaKC9u3iQA0)
 
 
 
