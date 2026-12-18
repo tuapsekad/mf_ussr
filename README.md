@@ -1491,6 +1491,19 @@
 
 [Пограничный пёс Алый(1979)](https://max.ru/channel_mf_ussr/AaKC9u3iQA0)
 
+[А если это любовь?(1961)](https://max.ru/channel_mf_ussr/AaKH2RGcO-I)
+
+[Василий Буслаев(1982)](https://max.ru/channel_mf_ussr/AaKH2SRxJhw)
+
+[Синяя птица(1976)](https://max.ru/channel_mf_ussr/AaKH2THqAec)
+
+[Семеро солдатиков(1982)](https://max.ru/channel_mf_ussr/AaKH4gkzYSU)
+
+[В тридевятом царстве...(1970)](https://max.ru/channel_mf_ussr/AaKH4hGOXNYv)
+
+[Проданный смех(1981)](https://max.ru/channel_mf_ussr/AaKH4h9yE94)
+
+
 
 
 
