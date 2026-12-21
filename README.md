@@ -1505,7 +1505,13 @@
 
 [Конёк-Горбунок(1941)](https://max.ru/channel_mf_ussr/AaKSFPBZEXc)
 
+[Стакан воды(1979)](https://max.ru/channel_mf_ussr/AaKXCNytTVk)
 
+[Трактир на Пятницкой(1977)](https://max.ru/channel_mf_ussr/AaKXCPA0NW8)
+
+[Алые паруса(1961)](https://max.ru/channel_mf_ussr/AaKXCQ46UgA)
+
+[Эскадрон гусар летучих(1980)](Эскадрон гусар летучих(1980))
 
 
 
