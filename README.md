@@ -322,7 +322,9 @@
 
 [Оранжевое горлышко(1954)](https://max.ru/channel_mf_ussr/AaKCrSNDI6A)
 
+[Самый, самый, самый, самый(1966)](https://max.ru/channel_mf_ussr/AaKXSxNpHjw)
 
+[Три банана(1971)](https://max.ru/channel_mf_ussr/AaKXmGOgJB4)
 
 
 ### Художественные фильмы
