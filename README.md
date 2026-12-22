@@ -1515,6 +1515,18 @@
 
 [Эскадрон гусар летучих(1980)](https://max.ru/channel_mf_ussr/AaKXC7eXe-4)
 
+[Белеет парус одинокий(1937)](https://max.ru/channel_mf_ussr/AaKcAq-MfiQ)
+
+[Валентина(1980)](https://max.ru/channel_mf_ussr/AaKcAzOkak8)
+
+[Серёжа(1960)](https://max.ru/channel_mf_ussr/AaKcA_fWBDw)
+
+[В квадрате 45(1955)](https://max.ru/channel_mf_ussr/AaKcGtMEQMM)
+
+[Девушка с гитарой(1958)](https://max.ru/channel_mf_ussr/AaKcGu-OZBM)
+
+
+
 
 
 
