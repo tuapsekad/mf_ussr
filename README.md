@@ -1525,7 +1525,15 @@
 
 [Девушка с гитарой(1958)](https://max.ru/channel_mf_ussr/AaKcGu-OZBM)
 
+[Чисто английское убийство(1974)](https://max.ru/channel_mf_ussr/AaKhAqLNBKQ)
 
+[Ребро Адама(1990)](https://max.ru/channel_mf_ussr/AaKhArYlcp8)
+
+[На подмостках сцены(1956)](https://max.ru/channel_mf_ussr/AaKhDRwEe6g)
+
+[Первое свидание(1960)](https://max.ru/channel_mf_ussr/AaKhDS1cM5o)
+
+[Корона Российской империи, или Снова неуловимые(1971)](https://max.ru/channel_mf_ussr/AaKhD0iJMuQ)
 
 
 
