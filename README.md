@@ -326,6 +326,8 @@
 
 [Три банана(1971)](https://max.ru/channel_mf_ussr/AaKXmGOgJB4)
 
+[Домовёнок Кузя(1984-1986)](https://max.ru/channel_mf_ussr/AaKhl1aseRU)
+
 
 ### Художественные фильмы
 
@@ -1535,7 +1537,7 @@
 
 [Корона Российской империи, или Снова неуловимые(1971)](https://max.ru/channel_mf_ussr/AaKhD0iJMuQ)
 
-
+[Тень(1971)](https://max.ru/channel_mf_ussr/AaKhlz67PTE)
 
 
 
