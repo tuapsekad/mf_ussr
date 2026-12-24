@@ -1539,6 +1539,18 @@
 
 [Тень(1971)](https://max.ru/channel_mf_ussr/AaKhlz67PTE)
 
+[Проверка на дорогах(1971)](https://max.ru/channel_mf_ussr/AaKmXlSeT9M)
+
+[Из жизни отдыхающих(1980)](https://max.ru/channel_mf_ussr/AaKmYDcmWow)
+
+[Алёшкина любовь(1960)](https://max.ru/channel_mf_ussr/AaKmZE5iZBY)
+
+[Чрезвычайный комиссар(1970)](https://max.ru/channel_mf_ussr/AaKmbSiGfIA)
+
+[Как закалялась сталь(1973)](https://max.ru/channel_mf_ussr/AaKmc4bVY6o)
+
+
+
 
 
 
