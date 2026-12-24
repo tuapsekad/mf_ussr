@@ -328,6 +328,12 @@
 
 [Домовёнок Кузя(1984-1986)](https://max.ru/channel_mf_ussr/AaKhl1aseRU)
 
+[Мисс Новый год(1991)](https://max.ru/channel_mf_ussr/AaKmgpI9bes)
+
+[Серебряное копытце(1977)](https://max.ru/channel_mf_ussr/AaKmjYkRVnA)
+
+
+
 
 ### Художественные фильмы
 
