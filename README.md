@@ -1555,6 +1555,9 @@
 
 [Как закалялась сталь(1973)](https://max.ru/channel_mf_ussr/AaKmc4bVY6o)
 
+[Всего одна ночь(1976)](https://max.ru/channel_mf_ussr/AaKnWQUiKqo)
+
+[Профессия – следователь(1982)](https://max.ru/channel_mf_ussr/AaKnXabTZuc)
 
 
 
