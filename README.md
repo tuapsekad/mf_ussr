@@ -332,6 +332,21 @@
 
 [Серебряное копытце(1977)](https://max.ru/channel_mf_ussr/AaKmjYkRVnA)
 
+[Падал прошлогодний снег(1983)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[Новогодняя песенка Деда Мороза(1982)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[Кто придет на Новый год(1982)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[Снегурята(1986)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[Новогоднее приключение(1980)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[А кто волшебник?!(1972)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[Великолепный Гоша(1988)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
+
+[Ель(1984)](https://max.ru/channel_mf_ussr/AaKrcPOyEyY)
 
 
 
@@ -1558,6 +1573,8 @@
 [Всего одна ночь(1976)](https://max.ru/channel_mf_ussr/AaKnWQUiKqo)
 
 [Профессия – следователь(1982)](https://max.ru/channel_mf_ussr/AaKnXabTZuc)
+
+[Кадкина всякий знает(1976)](Кадкина всякий знает(1976))
 
 
 
