@@ -1574,7 +1574,7 @@
 
 [Профессия – следователь(1982)](https://max.ru/channel_mf_ussr/AaKnXabTZuc)
 
-[Кадкина всякий знает(1976)](Кадкина всякий знает(1976))
+[Кадкина всякий знает(1976)](https://max.ru/channel_mf_ussr/AaKrWyobVOU)
 
 
 
